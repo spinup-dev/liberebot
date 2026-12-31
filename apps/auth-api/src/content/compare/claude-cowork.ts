@@ -121,7 +121,7 @@ export const CLAUDE_COWORK_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival:
         "Closed source; the terms prohibit reverse engineering. Its plugins are on GitHub under the Apache License 2.0.",
       better: "openbot",
@@ -203,7 +203,7 @@ export const CLAUDE_COWORK_COMPARISON: Comparison = {
     {
       question: "Is Claude Cowork open source?",
       answer:
-        "No. Claude Cowork is closed source, and Anthropic's terms prohibit reverse engineering. Its plugins are on GitHub under the Apache License 2.0. OpenBot's source code is on GitHub under the PolyForm Noncommercial License 1.0.0.",
+        "No. Claude Cowork is closed source, and Anthropic's terms prohibit reverse engineering. Its plugins are on GitHub under the Apache License 2.0. OpenBot's source code is on GitHub.",
     },
   ],
   sources: [

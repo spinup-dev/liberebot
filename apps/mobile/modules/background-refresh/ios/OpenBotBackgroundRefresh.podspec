@@ -3,7 +3,6 @@ Pod::Spec.new do |s|
   s.version        = '1.0.0'
   s.summary        = 'Background App Refresh for OpenBot'
   s.description    = 'Schedules iOS app refresh tasks and gives each run to JavaScript, so the app reads its servers in the background.'
-  s.license        = 'PolyForm-Noncommercial-1.0.0'
   s.author         = 'OpenBot'
   s.homepage       = 'https://openbot.run'
   s.platforms      = { :ios => '16.4' }

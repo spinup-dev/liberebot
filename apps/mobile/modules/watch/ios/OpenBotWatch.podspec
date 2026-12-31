@@ -3,7 +3,6 @@ Pod::Spec.new do |s|
   s.version        = '1.0.0'
   s.summary        = 'The link between the OpenBot Apple Watch app and JavaScript'
   s.description    = 'Sends the agents to the paired Apple Watch and gives the requests of the watch to JavaScript.'
-  s.license        = 'PolyForm-Noncommercial-1.0.0'
   s.author         = 'OpenBot'
   s.homepage       = 'https://openbot.run'
   s.platforms      = { :ios => '16.4' }

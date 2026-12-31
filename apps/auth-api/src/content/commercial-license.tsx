@@ -25,8 +25,8 @@ export function CommercialLicense() {
       <p>
         1.5 Two licenses. This agreement is the commercial license for the Software (the "Commercial License").
         References in this agreement to "this license" mean the Commercial License. Any use that is not Commercial Use
-        is governed by the PolyForm Noncommercial License 1.0.0 (the "Non-Commercial License"), which applies to that
-        use independently of the Commercial License.
+        is governed by the separate Non-Commercial License, which applies to that use independently of the Commercial
+        License.
       </p>
       <p>
         1.6 "Seat" means one license, purchased under an Order, that is assigned to one individual by email address

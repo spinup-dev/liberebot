@@ -4,20 +4,20 @@ The WhatsApp client of the WhatsApp connector: a fork of Baileys without its cop
 own Signal-protocol code, and the encrypted store of one linked device. The connector itself
 (`src/backend/messaging/whatsapp/`) uses this package; see [docs/messaging.md](../../docs/messaging.md).
 
-| Path | What it is | License |
+| Path | What it is | License or origin |
 | --- | --- | --- |
 | `vendor/baileys/` | Baileys v7.0.0-rc14, with the patches in `vendor/baileys/OPENBOT-PATCHES.md` | MIT (`vendor/baileys/LICENSE`) |
 | `vendor/baileys/types/` | Declarations of the vendor, made by `bun run vendor:types` | MIT |
-| `src/signal/`, `src/signal-repository.ts` | Signal sessions and sender keys, clean-room | PolyForm Noncommercial 1.0.0 |
-| `src/auth-store.ts` | The device's encrypted SQLite store | PolyForm Noncommercial 1.0.0 |
-| `docs/signal-protocol-notes.md` | The protocol facts that the Signal code is written from | PolyForm Noncommercial 1.0.0 |
+| `src/signal/`, `src/signal-repository.ts` | Signal sessions and sender keys, clean-room | OpenBot |
+| `src/auth-store.ts` | The device's encrypted SQLite store | OpenBot |
+| `docs/signal-protocol-notes.md` | The protocol facts that the Signal code is written from | OpenBot |
 | `test-vectors/` | Known-answer data for `scripts/whatsapp-signal-e2e.ts` | Data |
 
 ## Why a fork
 
 Upstream Baileys imports `libsignal` (GPL-3.0) for Signal sessions and sender keys, and
 `whatsapp-rust-bridge`, whose WebAssembly build contains `wacore-libsignal` (files marked
-`AGPL-3.0-only`). OpenBot is PolyForm Noncommercial 1.0.0 and cannot ship either. The fork removes
+`AGPL-3.0-only`). OpenBot cannot ship either. The fork removes
 both and gets its Signal code from `src/signal/`. Every other dependency is MIT, BSD-3-Clause,
 Apache-2.0, ISC or BlueOak-1.0.0.
 

@@ -10,7 +10,6 @@ export const OPENBOT_X_HANDLE = "@OpenBot_";
 const OPENBOT_X_URL = "https://x.com/OpenBot_";
 const OPENBOT_REPOSITORY_URL = "https://github.com/openbot-hub/openbot";
 const OPENBOT_PRODUCT_HUNT_URL = "https://www.producthunt.com/products/openbot-3";
-const OPENBOT_LICENSE_URL = "https://polyformproject.org/licenses/noncommercial/1.0.0/";
 const OPENBOT_ORGANIZATION_ID = `${OPENBOT_SITE_URL}#organization`;
 const OPENBOT_WEBSITE_ID = `${OPENBOT_SITE_URL}#website`;
 const OPENBOT_APPLICATION_ID = `${OPENBOT_SITE_URL}#app`;
@@ -107,7 +106,6 @@ export function openBotSoftwareApplication(facts: OpenBotApplicationFacts) {
     },
     softwareVersion: facts.version,
     screenshot: facts.screenshot,
-    license: OPENBOT_LICENSE_URL,
     publisher: { "@id": OPENBOT_ORGANIZATION_ID },
     sameAs: [OPENBOT_REPOSITORY_URL, OPENBOT_PRODUCT_HUNT_URL],
   } as const;

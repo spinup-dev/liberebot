@@ -479,7 +479,7 @@ export const messages = {
     "Ya, untuk penggunaan pribadi dan nonkomersial lainnya. Harga OpenBot $0 dan semua fitur tersedia. Anda hanya membayar penyedia AI melalui paket atau kunci API yang sudah Anda miliki. Penggunaan komersial memerlukan lisensi.",
   "sitePage.landing.faq.source.question": "Apakah kode sumber OpenBot terbuka?",
   "sitePage.landing.faq.source.answer":
-    "Ya. Seluruh kode sumber tersedia di GitHub sehingga Anda dapat memeriksa cara kerja OpenBot. Anda dapat mengubah dan menjalankannya secara gratis untuk keperluan nonkomersial, seperti proyek pribadi, studi, atau penelitian. Penggunaan komersial memerlukan lisensi terpisah. Lisensinya adalah PolyForm Noncommercial 1.0.0.",
+    "Ya. Seluruh kode sumber tersedia di GitHub sehingga Anda dapat memeriksa cara kerja OpenBot. Anda dapat mengubah dan menjalankannya secara gratis untuk keperluan nonkomersial, seperti proyek pribadi, studi, atau penelitian. Penggunaan komersial memerlukan lisensi terpisah.",
   "sitePage.landing.faq.source.link": "Lihat kode sumber di GitHub",
   "sitePage.landing.faq.plans.question": "Bisakah saya menggunakan paket ChatGPT atau Claude saya?",
   "sitePage.landing.faq.plans.answer":

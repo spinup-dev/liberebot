@@ -122,7 +122,7 @@ export const CHATGPT_DOTS_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival:
         "A closed service that runs only in OpenAI's cloud. The auto-review rules that check a dot's actions are in the open-source Codex repository.",
       better: "openbot",
@@ -207,7 +207,7 @@ export const CHATGPT_DOTS_COMPARISON: Comparison = {
     {
       question: "Is ChatGPT dots open source?",
       answer:
-        "No. Dots are a closed service that runs only in OpenAI's cloud. The auto-review rules that check a dot's actions are in the open-source Codex repository. OpenBot's source code is on GitHub under the PolyForm Noncommercial License 1.0.0.",
+        "No. Dots are a closed service that runs only in OpenAI's cloud. The auto-review rules that check a dot's actions are in the open-source Codex repository. OpenBot's source code is on GitHub.",
     },
   ],
   sources: [

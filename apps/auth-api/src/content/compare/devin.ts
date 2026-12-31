@@ -121,7 +121,7 @@ export const DEVIN_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival: "Proprietary. Cognition's terms prohibit reverse engineering.",
       better: "openbot",
     },

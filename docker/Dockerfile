@@ -33,7 +33,6 @@ ARG VERSION=unknown
 ARG REVISION=unknown
 LABEL org.opencontainers.image.title=OpenBot \
   org.opencontainers.image.source=https://github.com/nightly-labs/openbot \
-  org.opencontainers.image.licenses=PolyForm-Noncommercial-1.0.0 \
   org.opencontainers.image.version=${VERSION} \
   org.opencontainers.image.revision=${REVISION}
 ENV LANG=C.UTF-8 XDG_RUNTIME_DIR=/run/openbot

@@ -120,7 +120,7 @@ export const GROK_BOT_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival: "Not stated by xAI.",
       better: "openbot",
     },

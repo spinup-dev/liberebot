@@ -89,7 +89,7 @@ interface BuiltSkill {
   bundleSha256: string;
   files: string[];
   featured: boolean;
-  license: "Apache-2.0" | "MIT" | "PolyForm-Noncommercial-1.0.0";
+  license?: "Apache-2.0" | "MIT";
   source:
     | { provider: "openbot"; url: string }
     | {
@@ -107,7 +107,6 @@ export async function buildProductionCatalog(outputArgument?: string): Promise<s
   validateOutputTarget(output);
   const version = catalogVersionNumber(spec.catalogVersion);
   const license = await readFile(join(sourceRoot, "licenses", "APACHE-2.0.txt"), "utf8");
-  const openbotLicense = await readFile(join(projectRoot, "LICENSE"), "utf8");
   await mkdir(dirname(output), { recursive: true });
   const staging = await mkdtemp(join(dirname(output), ".openbot-production-catalog-"));
 
@@ -123,8 +122,14 @@ export async function buildProductionCatalog(outputArgument?: string): Promise<s
           ? await packArchive(pack, spec.sources[skill.source])
           : skill.source === "stripe"
             ? await copiedArchive(skill.slug)
-            : await promptArchive(skill, skill.source === "openbot" ? openbotLicense : license, spec.sources);
-      const preview = inspectGeneratedArchive(archive, pack !== undefined || skill.source === "stripe");
+            : await promptArchive(skill, license, spec.sources);
+      const archiveKind =
+        pack !== undefined || skill.source === "stripe"
+          ? "vendored"
+          : skill.source === "openbot"
+            ? "openbot"
+            : "prompt";
+      const preview = inspectGeneratedArchive(archive, archiveKind);
       if (preview.slug !== skill.slug) {
         throw new Error(`Skill folder ${skill.slug} does not match its SKILL.md name (${preview.slug}).`);
       }
@@ -148,7 +153,7 @@ export async function buildProductionCatalog(outputArgument?: string): Promise<s
         bundleSha256,
         files: preview.files,
         featured: skill.featured,
-        license: skillLicense(skill.source),
+        ...(skill.source === "openbot" ? {} : { license: skillLicense(skill.source) }),
         source:
           skill.source === "openbot"
             ? {
@@ -204,14 +209,22 @@ function validateSkillMarkdown(slug: string, markdown: string): void {
 async function promptArchive(skill: SkillSpec, license: string, sources: CatalogSpec["sources"]): Promise<Uint8Array> {
   const markdown = await readFile(join(sourceRoot, "skills", skill.slug, "SKILL.md"), "utf8");
   validateSkillMarkdown(skill.slug, markdown);
-  const notice =
-    skill.source === "openbot"
-      ? "Original Skill instructions by the OpenBot team. Licensed under PolyForm Noncommercial 1.0.0 (LICENSE.txt).\n"
-      : createSkillNotice(skill, sources[skill.source]);
+  if (skill.source === "openbot") {
+    return zipSync(
+      {
+        "NOTICE.txt": [
+          utf8Bytes("Original Skill instructions by the OpenBot team.\n"),
+          { mtime: zipTimestamp },
+        ],
+        "SKILL.md": [utf8Bytes(markdown), { mtime: zipTimestamp }],
+      },
+      { level: 9 },
+    );
+  }
   return zipSync(
     {
       "LICENSE.txt": [utf8Bytes(license), { mtime: zipTimestamp }],
-      "NOTICE.txt": [utf8Bytes(notice), { mtime: zipTimestamp }],
+      "NOTICE.txt": [utf8Bytes(createSkillNotice(skill, sources[skill.source])), { mtime: zipTimestamp }],
       "SKILL.md": [utf8Bytes(markdown), { mtime: zipTimestamp }],
     },
     { level: 9 },
@@ -378,18 +391,18 @@ function packNotice(notice: string, pack: Pack, upstream: UpstreamSource): strin
   return `${notice.trimEnd()}\n\nOpenBot publishes that plugin at commit \`${upstream.commit}\` as the skill \`${prefix}\`, which installs\neach folder of its \`skills/\` as the skill \`${prefix}-<folder>\`. The changes are: names of other ${prefix}\nskills in links, commands and mentions start with \`${prefix}-\`, \`disable-model-invocation\` is removed, the\n\`${prefix} in OpenBot\` section is added to each \`SKILL.md\`, a skill that names a subagent gets \`agents/\`, links\nto files outside the skills go to the upstream commit, and the index \`SKILL.md\` is added.\n`;
 }
 
-function skillLicense(source: SkillSpec["source"]): BuiltSkill["license"] {
-  if (source === "openbot") return "PolyForm-Noncommercial-1.0.0";
+function skillLicense(source: Exclude<SkillSpec["source"], "openbot">): "Apache-2.0" | "MIT" {
   return source === "cursor" || source === "stripe" ? "MIT" : "Apache-2.0";
 }
 
-function inspectGeneratedArchive(archive: Uint8Array, vendored: boolean) {
+function inspectGeneratedArchive(archive: Uint8Array, kind: "vendored" | "prompt" | "openbot") {
   if (archive.byteLength === 0 || archive.byteLength > 10 * 1024 * 1024) {
     throw new Error("Generated skill archive exceeds the marketplace size limit.");
   }
   const entries = unzipSync(archive);
   const files = Object.keys(entries).sort();
-  if (vendored ? files.length > 200 : files.join("\n") !== "LICENSE.txt\nNOTICE.txt\nSKILL.md") {
+  const expected = kind === "openbot" ? "NOTICE.txt\nSKILL.md" : "LICENSE.txt\nNOTICE.txt\nSKILL.md";
+  if (kind === "vendored" ? files.length > 200 : files.join("\n") !== expected) {
     throw new Error(
       `Generated skill archive contains ${files.length} unexpected files: ${files.slice(0, 10).join(", ")}.`,
     );
@@ -633,14 +646,14 @@ function createSkillNotice(skill: Extract<SkillSpec, { upstreamSkill: string }>,
 function createUpstreamNotices(spec: CatalogSpec, skills: BuiltSkill[]): string {
   const entries = skills.map((skill) =>
     skill.source.provider === "openbot"
-      ? `- **${skill.slug}** — original OpenBot team instructions; PolyForm Noncommercial 1.0.0.`
+      ? `- **${skill.slug}** — original OpenBot team instructions.`
       : skill.source.provider === "cursor"
         ? `- **${skill.slug}** — copy of [${skill.source.upstreamSkill}](${skill.source.url}) from cursor commit \`${skill.source.commit}\`, with pstack skill names prefixed; MIT.`
         : skill.source.provider === "stripe"
           ? `- **${skill.slug}** — copy of [${skill.source.upstreamSkill}](${skill.source.url}) from stripe commit \`${skill.source.commit}\`, with a shorter description; MIT.`
           : `- **${skill.slug}** — derivative of [${skill.source.upstreamSkill}](${skill.source.url}) from ${skill.source.provider} commit \`${skill.source.commit}\`.`,
   );
-  return `# Upstream Notices\n\nThis catalog contains original OpenBot team skills under PolyForm Noncommercial 1.0.0, derivatives from the pinned OpenAI and Anthropic repositories under Apache License 2.0, the skills of the pinned Cursor pstack plugin, with their names prefixed, under the MIT License, and a copy of a skill from the pinned Stripe repository under the MIT License. Each bundle includes its applicable license and notice.\n\n${entries.join("\n")}\n\nCatalog version: \`${spec.catalogVersion}\`\n`;
+  return `# Upstream Notices\n\nThis catalog contains original OpenBot team skills, derivatives from the pinned OpenAI and Anthropic repositories under Apache License 2.0, the skills of the pinned Cursor pstack plugin, with their names prefixed, under the MIT License, and a copy of a skill from the pinned Stripe repository under the MIT License. Each bundle includes its applicable license and notice.\n\n${entries.join("\n")}\n\nCatalog version: \`${spec.catalogVersion}\`\n`;
 }
 
 function upstreamSkillUrl(skill: Extract<SkillSpec, { upstreamSkill: string }>, upstream: UpstreamSource): string {

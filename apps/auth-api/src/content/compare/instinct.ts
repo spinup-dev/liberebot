@@ -112,7 +112,7 @@ export const INSTINCT_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival: "A closed service that runs only on Instinct's servers.",
       better: "openbot",
     },
@@ -197,7 +197,7 @@ export const INSTINCT_COMPARISON: Comparison = {
     {
       question: "Is Instinct open source?",
       answer:
-        "No. Instinct is a closed service. OpenBot's source code is on GitHub under the PolyForm Noncommercial License 1.0.0.",
+        "No. Instinct is a closed service. OpenBot's source code is on GitHub.",
     },
   ],
   sources: [

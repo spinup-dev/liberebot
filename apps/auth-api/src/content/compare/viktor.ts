@@ -115,7 +115,7 @@ export const VIKTOR_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival: "A closed service that runs only on Viktor's servers.",
       better: "openbot",
     },
@@ -202,7 +202,7 @@ export const VIKTOR_COMPARISON: Comparison = {
     {
       question: "Is Viktor open source?",
       answer:
-        "No. Viktor is a closed service. OpenBot's source code is on GitHub under the PolyForm Noncommercial License 1.0.0.",
+        "No. Viktor is a closed service. OpenBot's source code is on GitHub.",
     },
   ],
   sources: [

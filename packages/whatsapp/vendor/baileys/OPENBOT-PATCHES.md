@@ -10,7 +10,7 @@ Copied: `src/` and `WAProto/` (without `WAProto/fix-imports.js`). Every changed 
 
 Upstream Baileys imports `libsignal` (GPL-3.0) for Signal sessions and sender keys, and
 `whatsapp-rust-bridge`, whose WebAssembly build contains `wacore-libsignal` (files marked
-`AGPL-3.0-only`). OpenBot is PolyForm Noncommercial 1.0.0 and cannot ship either. The patches remove
+`AGPL-3.0-only`). OpenBot cannot ship either. The patches remove
 both and plug in OpenBot's clean-room Signal module (`../../src/signal`, see `../../README.md`).
 
 ## Removed

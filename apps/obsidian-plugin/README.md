@@ -111,7 +111,6 @@ bun run test:obsidian -- \
 The default email is `openbot-dev-host@example.com`. Use `--email=<test address>` to change it.
 The report is in `.openbot-build/obsidian-plugin-e2e/report.json`.
 
-## License
+## Third-party licenses
 
-[PolyForm Noncommercial License 1.0.0](../../LICENSE). The bundle includes the licenses
-of its dependencies.
+The bundle includes the licenses of its dependencies.

@@ -13812,7 +13812,7 @@ All notable changes to OpenBot will be documented here. The project follows
 - You can put videos (MP4, MOV) and audio files (MP3, M4A, WAV, AAC, OGG, FLAC) on a canvas. Drop, paste or upload them, as you do with pictures. An asset step plays the clip, and it can send the clip to an agent, or to a video step whose model takes videos or audio. On a joined server, the server must be on the new OpenBot version for this.
 - A new server setting, "Load remote content in chats" (Server Settings > General > Privacy). It is off by default. While it is off, chats load nothing from other web sites until you click: a picture in a message or a Markdown file shows "Load picture", a diagram that names a picture shows "Load diagram", agent pages and HTML file previews show without scripts until you click "Run page", and backdrop pages show without scripts. Owners and admins change the setting, and it applies to everyone on the server, on desktop, in the web client and on the phone. On a joined server, the server must also be on this version; until then, the app treats the setting as off.
 - On watchOS 26 and later, a server tells the Apple Watch widgets when the state of your agents changes, so the OpenBot card and complications update soon also when the watch app is closed. The server must also be on this version.
-- Guides has two new articles. "Is OpenBot Open Source?" explains the PolyForm Noncommercial license, what you can do for free and when you need a commercial license. "OpenCode and Codex Errors" explains five common agent errors and how to fix them. The article about AI agents and agentic AI now starts with a short answer and a table of the differences.
+- Guides has two new articles. "Is OpenBot Open Source?" explains the license, what you can do for free and when you need a commercial license. "OpenCode and Codex Errors" explains five common agent errors and how to fix them. The article about AI agents and agentic AI now starts with a short answer and a table of the differences.
 - Each plugin page on openbot.run now shows the MCP server of each app in the plugin: the address of a remote server, or the command of a local server.
 - You can paste images into the chat of the Chrome extension: in the chat of an agent, in a thread and in a channel. Each image shows above the text box until you send it, and you can remove it before you send. A thread on a server that does not take files keeps text only.
 
@@ -29371,7 +29371,7 @@ contains all changes of 0.21.1.
 
 ### Changed
 
-- Changed the project license from Apache-2.0 to PolyForm Noncommercial 1.0.0.
+- Changed the project license.
 - Publish the OpenBot application for macOS only in this release while Windows application packaging is
   paused.
 - Start Remote Control only from the server header and keep a hidden session active until the user

@@ -26,7 +26,6 @@ files:
   - out/**/*
   - "!out/THIRD-PARTY-LICENSES.txt"
   - package.json
-  - LICENSE
   - NOTICE
   - "!node_modules/@anthropic-ai/claude-agent-sdk-darwin-*/**/*"
   - "!node_modules/@anthropic-ai/claude-agent-sdk-linux-*/**/*"

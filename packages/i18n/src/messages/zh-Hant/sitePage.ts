@@ -427,7 +427,7 @@ export const messages = {
     "是的，個人使用及其他非商業用途免費。OpenBot 售價 $0，沒有任何鎖定功能。你只需透過已有的方案或 API 金鑰向 AI 供應商付費。商業用途需要許可證。",
   "sitePage.landing.faq.source.question": "OpenBot 的原始碼開放嗎？",
   "sitePage.landing.faq.source.answer":
-    "是的。全部原始碼都在 GitHub 上公開，你可以檢視 OpenBot 究竟做了什麼。在非商業用途下，例如個人專案、學習或研究，你可以免費修改和執行它。商業用途需要單獨的許可證。許可證為 PolyForm Noncommercial 1.0.0。",
+    "是的。全部原始碼都在 GitHub 上公開，你可以檢視 OpenBot 究竟做了什麼。在非商業用途下，例如個人專案、學習或研究，你可以免費修改和執行它。商業用途需要單獨的許可證。",
   "sitePage.landing.faq.source.link": "在 GitHub 上檢視原始碼",
   "sitePage.landing.faq.plans.question": "我可以使用自己的 ChatGPT 或 Claude 方案嗎？",
   "sitePage.landing.faq.plans.answer":

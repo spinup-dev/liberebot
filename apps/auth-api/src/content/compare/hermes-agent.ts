@@ -121,7 +121,7 @@ export const HERMES_AGENT_COMPARISON: Comparison = {
     {
       icon: "code",
       topic: "Source code",
-      openbot: "On GitHub, under the PolyForm Noncommercial License 1.0.0.",
+      openbot: "On GitHub.",
       rival: "On GitHub, under the MIT License.",
     },
   ],
@@ -190,7 +190,7 @@ export const HERMES_AGENT_COMPARISON: Comparison = {
     {
       question: "Is Hermes Agent open source?",
       answer:
-        "Yes. Hermes Agent is on GitHub under the MIT License, which also allows commercial use. OpenBot's source code is on GitHub under the PolyForm Noncommercial License 1.0.0, and commercial use needs a separate license.",
+        "Yes. Hermes Agent is on GitHub under the MIT License, which also allows commercial use. OpenBot's source code is on GitHub, and commercial use needs a separate license.",
     },
     {
       question: "Does Hermes Agent have a mobile app?",

@@ -13,13 +13,9 @@ export function IsOpenBotOpenSource() {
       </p>
 
       <p>
-        The license is the{" "}
-        <a href={OPENBOT_LINKS.license} target="_blank" rel={EXTERNAL_LINK_REL}>
-          PolyForm Noncommercial License 1.0.0
-        </a>
-        . It is not an OSI-approved open source license, because commercial use needs a separate license. Many people
-        call this model "source-available". This guide explains what the license lets you do, and when you need the
-        commercial license.
+        OpenBot uses its own license terms. They are not an OSI-approved open source license, because commercial use
+        needs a separate license. Many people call this model "source-available". This guide explains what you can do
+        for free, and when you need the commercial license.
       </p>
 
       <h2>OpenBot license at a glance</h2>
@@ -37,10 +33,6 @@ export function IsOpenBotOpenSource() {
             <td>Yes. The code of the apps and the server is on GitHub.</td>
           </tr>
           <tr>
-            <td>Which license?</td>
-            <td>PolyForm Noncommercial 1.0.0.</td>
-          </tr>
-          <tr>
             <td>Can I use it for free?</td>
             <td>Yes, for any noncommercial purpose.</td>
           </tr>
@@ -50,7 +42,7 @@ export function IsOpenBotOpenSource() {
           </tr>
           <tr>
             <td>Can I share my copy?</td>
-            <td>Yes, with the license terms and its required notices.</td>
+            <td>Yes.</td>
           </tr>
           <tr>
             <td>Can my company use it at work?</td>
@@ -65,7 +57,7 @@ export function IsOpenBotOpenSource() {
 
       <h2>What you can do for free</h2>
 
-      <p>The PolyForm Noncommercial License lets you use OpenBot for any noncommercial purpose. Examples are:</p>
+      <p>You can use OpenBot for any noncommercial purpose. Examples are:</p>
 
       <ul>
         <li>Personal projects, hobby work and private use at home.</li>
@@ -73,11 +65,7 @@ export function IsOpenBotOpenSource() {
         <li>Work in a charity, a school or university, a public research group or a government body.</li>
       </ul>
 
-      <p>
-        For these purposes, you can also change the code and give copies to other people. Each person who gets a copy
-        from you must also get the license terms, or the link to them, and the lines that start with "Required Notice:"
-        in the license file.
-      </p>
+      <p>For these purposes, you can also change the code and give copies to other people.</p>
 
       <h2>When you need the commercial license</h2>
 
@@ -134,12 +122,6 @@ export function IsOpenBotOpenSource() {
       <p>
         Its code is open to read and change, and it is free for noncommercial use. It is not open source in the strict
         OSI meaning, because the license does not let you use it commercially without a commercial license.
-      </p>
-
-      <h3>What is PolyForm Noncommercial?</h3>
-      <p>
-        It is a standard software license from the PolyForm Project. It gives you the right to use, change and share the
-        software for any purpose that is not commercial. It also gives a patent license for the same use.
       </p>
 
       <h3>Can I self-host OpenBot?</h3>

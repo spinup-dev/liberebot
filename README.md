@@ -387,7 +387,7 @@ The plugin uses the account service for sign-in and server access. Signal sets u
 or an encrypted relay connection to the server. Your agent and its provider receive the message
 and any text you attach. The plugin sends no analytics. See the [privacy notice](PRIVACY.md#obsidian-plugin)
 for server data use and the [plugin guide](apps/obsidian-plugin/README.md) for installation,
-self-hosting and testing. The [PolyForm Noncommercial License 1.0.0](LICENSE) applies.
+self-hosting and testing.
 
 ## Development
 
@@ -842,13 +842,9 @@ gives Synthetify Labs a license to use the contribution. Community behavior is g
 
 ## License and attribution
 
-[![License](https://img.shields.io/badge/license-PolyForm_Noncommercial_1.0.0-blue.svg)](LICENSE)
-
 Copyright 2026 Synthetify Labs spółka z ograniczoną odpowiedzialnością.
 
-Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, modify, and
-distribute the code for permitted noncommercial purposes. Commercial use requires a separate license
-from the copyright owner. Buy a commercial license in Settings → Billing (Starter for 1 license, or
+Commercial use requires a separate license from the copyright owner. Buy a commercial license in Settings → Billing (Starter for 1 license, or
 Team for 2 to 25 licenses) and give each license to an email address, or contact [licenses@openbot.run](mailto:licenses@openbot.run). Versions up to and including 0.1.11 remain
 available under Apache-2.0.
 See [NOTICE](NOTICE) for attribution and third-party notices.

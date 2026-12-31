@@ -57,7 +57,7 @@ function llmsTxt(): string {
           `- [Android APK](${absolute(OPENBOT_ANDROID_APK_LINK)}): Android 7.0 or later, for a phone with no Google Play`,
         ]
       : []),
-    `- [Source code](${OPENBOT_LINKS.repository}): PolyForm Noncommercial 1.0.0`,
+    `- [Source code](${OPENBOT_LINKS.repository})`,
     "",
   ];
 

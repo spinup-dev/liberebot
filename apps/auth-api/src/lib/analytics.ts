@@ -240,7 +240,6 @@ const LINK_DESTINATIONS = new Map<string, LandingDestination>([
   [OPENBOT_LINKS.repository, "repository"],
   [OPENBOT_LINKS.releases, "releases"],
   [OPENBOT_LINKS.changelog, "releases"],
-  [OPENBOT_LINKS.license, "license"],
   [OPENBOT_LINKS.privacy, "privacy"],
   [PRIVACY_POLICY_ROUTE, "privacy"],
   [OPENBOT_LINKS.documentation, "documentation"],

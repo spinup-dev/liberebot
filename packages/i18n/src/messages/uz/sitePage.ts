@@ -484,7 +484,7 @@ export const messages = {
     "Ha, shaxsiy va boshqa notijorat foydalanish uchun. OpenBot narxi $0, hech bir funksiya yopiq emas. Siz faqat oʻzingizdagi tarif yoki API kaliti orqali AI provayderingizga toʻlaysiz. Tijorat maqsadida foydalanish uchun litsenziya talab qilinadi.",
   "sitePage.landing.faq.source.question": "OpenBot manba kodi ochiqmi?",
   "sitePage.landing.faq.source.answer":
-    "Ha. Barcha manba kodi GitHub tizimida ochiq, shuning uchun OpenBot nima qilishini tekshirishingiz mumkin. Uni shaxsiy loyihalar, oʻqish yoki tadqiqot kabi notijorat maqsadlarda bepul oʻzgartirishingiz va ishga tushirishingiz mumkin. Tijorat maqsadida foydalanish uchun alohida litsenziya kerak. Litsenziya: PolyForm Noncommercial 1.0.0.",
+    "Ha. Barcha manba kodi GitHub tizimida ochiq, shuning uchun OpenBot nima qilishini tekshirishingiz mumkin. Uni shaxsiy loyihalar, oʻqish yoki tadqiqot kabi notijorat maqsadlarda bepul oʻzgartirishingiz va ishga tushirishingiz mumkin. Tijorat maqsadida foydalanish uchun alohida litsenziya kerak.",
   "sitePage.landing.faq.source.link": "GitHub tizimida manba kodini koʻrish",
   "sitePage.landing.faq.plans.question": "ChatGPT yoki Claude tarifimdan foydalana olamanmi?",
   "sitePage.landing.faq.plans.answer":

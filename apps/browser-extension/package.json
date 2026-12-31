@@ -3,7 +3,6 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "license": "PolyForm-Noncommercial-1.0.0",
   "scripts": {
     "dev": "MIMALLOC_ALLOW_THP=0 vite build --watch --mode development",
     "build": "MIMALLOC_ALLOW_THP=0 vite build",

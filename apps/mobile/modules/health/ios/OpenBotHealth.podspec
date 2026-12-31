@@ -3,7 +3,6 @@ Pod::Spec.new do |s|
   s.version        = '1.0.0'
   s.summary        = 'Apple Health access for OpenBot'
   s.description    = 'Reads Apple Health data and saves entries in it when the person allows an agent request.'
-  s.license        = 'PolyForm-Noncommercial-1.0.0'
   s.author         = 'OpenBot'
   s.homepage       = 'https://openbot.run'
   s.platforms      = { :ios => '16.4' }

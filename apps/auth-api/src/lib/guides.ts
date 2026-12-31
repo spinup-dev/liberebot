@@ -71,7 +71,7 @@ export const GUIDES_COLLECTION: ContentCollection<"guides"> = {
       slug: "is-openbot-open-source",
       title: "Is OpenBot Open Source? License, GitHub and Commercial Use",
       description:
-        "The OpenBot source code is public on GitHub under the PolyForm Noncommercial License 1.0.0. See what you can do for free and when you need a commercial license.",
+        "The OpenBot source code is public on GitHub. See what you can do for free and when you need a commercial license.",
       publishedAt: "2026-11-27",
       author: NEWS_AUTHOR,
       imageHeadline: { topic: "OPENBOT LICENSE", lines: ["Open source?", "Know the rules."] },
