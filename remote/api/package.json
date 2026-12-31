@@ -14,13 +14,13 @@
     "@discordjs/ws": "2.0.4",
     "@openbot/contracts": "workspace:*",
     "@openbot/i18n": "workspace:*",
-    "discord-api-types": "0.38.57",
+    "discord-api-types": "0.38.65",
     "effect": "catalog:",
     "jose": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "typescript": "catalog:"
   }
 }
